@@ -1,31 +1,28 @@
-# Kütüphaneler
+## Hotels App
+Hotels App, kullanıcıların otelleri keşfetmesini, konaklama seçeneklerini incelemesini ve otel bilgilerine kolayca ulaşmasını sağlayan modern bir web uygulamasıdır.
 
-- react-router-dom
-- @tanstack/react-query
-- formik: form içindeki verileri almamızı ve validasyon yapmamızı sağlar, state yönetimi için kullanacağız.
-- yup: form içindeki verileri almamızı ve validasyon yapmamızı sağlar, validasyon için kullanacağız. formik ile birlikte kullanacağız.
-- axios
-- lucide-react :ikonlar
-- react-toastify
-- tailwindcss
+## Özellikler
+* Otelleri listeleme
+* Otel detaylarını görüntüleme
+* API üzerinden dinamik veri yönetimi
+* Filtreleme
+* Form doldurma
+* Kullanıcı dostu arayüz
+* Responsive tasarım 
 
----
 
-## useQuery
 
-- Sayfa yüklendiği anda yapılacak sorgular için kullanılır.
-- Cache'leme gibi özellikleri vardır.
-- isLoading, error, data,refetch gibi veriler döner.
 
-## useMutation
+## Kullanılan Teknolojiler
+* React
+* React Router DOM
+* TanStack React Query
+* Formik
+* Yup
+* Axios
+* Lucide React
+* React Toastify
+* Tailwind CSS
 
-- Herhangi bir kullanıcı etkileşimde yapılacak sorgular için kullanılır.
-- Cache özelliği yoktur.
-- isPending,error,data,mutate verilerini döner.
-- onSuccess: sorgu başarılı olunca çalışan fonksiyon
-- onError: sorgu başarısız olunca çalışan fonksiyon
-
-## useQueryClient.inValidateQueries();
-
-- Daha önce yapılan sorguların cache'ini temizler.
-- Yani bir elemanı sildik ve arayüzden kalkmasını istiyoruz bunun için invalidateQueries ile cache'i temizleriz, tanstack oto olarak api'dan güncel verileri alır arayüz güncellenir.
+## Ekran Görüntüleri
+<img width="854" height="480" alt="Hotels" src="https://github.com/user-attachments/assets/bf70f2c5-8974-462b-80c3-31362760c355" />
